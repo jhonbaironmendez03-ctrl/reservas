@@ -1,0 +1,6 @@
+{
+  "name": "Sistema de Reservas Multi-Sede",
+  "description": "Agenda semanal interactiva para gestionar reservas por sedes, capacidades (PAX) y cabañas desde archivos Excel (.xlsx y .csv).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
